@@ -16,6 +16,11 @@ function App() {
           <h3>(apto 902)</h3>
         </span>
         <Logo />
+        <h2>Breakfast</h2>
+        <hr />
+        <Mains meals={mains} />
+        <h2 className="text-right">Jantar</h2>
+        <hr />
         <Mains meals={mains} />
         <aside className="aside">
           <Extras type="Sides" items={sides} />
