@@ -1,9 +1,81 @@
 {
+  "breakfast": [
+    {
+      "name": "Combinadinho Murilloves™",
+      "description": "Delicioso couvert de de paes de fermentação natural selados na manteiga, ovos mexidos com requeijão e bacon fritinho, hmmmm",
+      "price": "35"
+    },
+    {
+      "name": "Avocado Toast",
+      "description": "Pão de fermentação natural com manteiga, levemente tostado, ovo poché e pequenas fatias de abacate com um toque de queijo parmesão",
+      "price": "26"
+    },
+    {
+      "name": "Peanut Butter Jelly",
+      "description": "Pão de fermentação natural com bastante pasta de amendoim e geléia de frutas vermelhas.",
+      "price": "21"
+    },
+    {
+      "name": "Panqueca de banoffee",
+      "description": "Panquecas de farinha, chocolate (100%) e banana - sem adição de açúcar. Acompanha doce de leite, mel, ou pasta de amendoim.",
+      "price": "29"
+    },
+    {
+      "name": "Cacetinho com queijinho",
+      "description": "Pão na chapa paulista (na entrada) com uma generosa camada de requeijao e mussarela.",
+      "price": "15"
+    },
+    {
+      "name": "Salada de frutas",
+      "description": "Mix de banana, maçã, mamão, laranja e outras frutas. Acompanha granola e mel.",
+      "price": "18"
+    },
+    {
+      "name": "Yogurte grego",
+      "description": "Tradicional yogurte com granola e geléia de frutas.",
+      "price": "11"
+    }
+  ],
   "mains": [
+    {
+      "name": "Baguete Parisiense",
+      "description": "Super baguete francesa com queijo camembert ou brie, fatias finas de salame, requeijão light, mini strings de cenoura, mel, alface e geléia.",
+      "price": "37"
+    },
+    {
+      "name": "Taco Night",
+      "description": "Patinho moído fritinho (hummm) bem temperado, queijo picado, alface, pickles e catchup.",
+      "price": "29"
+    },
+    {
+      "name": "Nachos Y Guaca mole",
+      "description": "Porção abundante de nachos salgados e/ou agridoces, bowl de guaca mole mexicano tradicional - abacate, tomate, limão, cebola e sal.",
+      "price": "33"
+    },
+    {
+      "name": "Papas fritas Y queso",
+      "description": "Queijo mussarela servido sobre porção de batatas fritas salteadas na air fryer.",
+      "price": "19"
+    },
+    {
+      "name": "Talharim ao pesto",
+      "description": "Macarrão talharim e molho pesto com pequenas fatias de tomate.",
+      "price": "28"
+    },
+    {
+      "name": "Filé e Spaghetti al gorgonzola",
+      "description": "Medalhões de filé e espaguete ao molho gorgonzola.",
+      "price": "42"
+    },
+    {
+      "name": "Arroz e Carne na chapa",
+      "description": "Contrafilé na chapa com mix de pimentões, tomate, cebola. Acompanha porção de arroz.",
+      "price": "28"
+    },
     {
       "name": "The Caesar",
       "description": "Crisp romaine lettuce tossed with our homemade Caesar dressing, croutons, and shredded parmesan cheese.",
-      "price": "19"
+      "price": "17"
     },
     {
       "name": "Surf & Turf",
@@ -33,44 +105,51 @@
   ],
   "sides": [
     {
-      "name": "Fries",
-      "price": "5"
+      "name": "Árabe (Terradois, Recanto Chopp, Toshca)",
+      "price": "??"
     },
     {
-      "name": "Onion Rings",
-      "price": "4"
+      "name": "Don Diego empanadas",
+      "price": "??"
     },
     {
-      "name": "Has Brown",
-      "price": "3"
+      "name": "Sirene",
+      "price": "??"
     },
     {
-      "name": "Chicken Nuggets",
-      "price": "4"
+      "name": "Chicken Beer",
+      "price": "??"
     },
     {
-      "name": "Salad",
-      "price": "6"
+      "name": "Maná Poke",
+      "price": "??"
     },
     {
-      "name": "Coleslaw",
-      "price": "5"
+      "name": "Java's",
+      "price": "??"
+    },
+    {
+      "name": "Jerónimo",
+      "price": "??"
+    },
+    {
+      "name": "Mac",
+      "price": "??"
+    },
+    {
+      "name": "Pizza Nob Hill",
+      "price": "??"
     }
   ],
   "drinks": [
     {
-      "name": "Soft Drink",
+      "name": "Coquinha zero geladinha (hmmm)",
       "price": "4",
       "category": "drink"
     },
     {
-      "name": "Orange Juice",
+      "name": "Caldo de laranja",
       "price": "5",
-      "category": "drink"
-    },
-    {
-      "name": "Iced Tea",
-      "price": "4",
       "category": "drink"
     },
     {
@@ -79,7 +158,12 @@
       "category": "drink"
     },
     {
-      "name": "Smoothie",
+      "name": "Cappuccino Assassino",
+      "price": "8",
+      "category": "drink"
+    },
+    {
+      "name": "Tea",
       "price": "4",
       "category": "drink"
     },

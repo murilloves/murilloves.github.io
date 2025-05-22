@@ -1,9 +1,10 @@
 import Logo from "./components/Logo";
 import Mains from "./components/MainCourse";
 import Extras from "./components/Extras";
+import Category from "./components/Category";
 // import Total from "./components/Total";
 import { Provider } from "./Context";
-import { mains, sides, drinks } from "./json/menu-items.json";
+import { breakfast, mains, sides, drinks } from "./json/menu-items.json";
 
 import "./App.css";
 
@@ -11,19 +12,20 @@ function App() {
   return (
     <Provider>
       <div className="menu">
-        <span>
-          <h2>Home Menu</h2>
-          <h3>(apto 902)</h3>
-        </span>
+        <div className="flex justify-between text-xl font-[500]">
+          <span>Home Menu </span>
+          <span> (apto 902)</span>
+        </div>
         <Logo />
-        <h2>Breakfast</h2>
-        <hr />
+
+        <Category title="Breakfast" />
+        <Mains meals={breakfast} />
+
+        <Category title="Jantar" />
         <Mains meals={mains} />
-        <h2 className="text-right">Jantar</h2>
-        <hr />
-        <Mains meals={mains} />
+
         <aside className="aside">
-          <Extras type="Sides" items={sides} />
+          <Extras type="Comer fora" items={sides} />
           <Extras type="Drinks" items={drinks} />
         </aside>
         {/* <Total /> */}
