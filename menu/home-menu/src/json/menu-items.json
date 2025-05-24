@@ -34,6 +34,26 @@
       "name": "Yogurte grego",
       "description": "Tradicional yogurte com granola e geléia de frutas.",
       "price": "11"
+    },
+    {
+      "name": "Tapioca pão de queijo",
+      "description": "Tapioca, requeijão, mussarela e sal feitos na frigideira",
+      "price": "12"
+    },
+    {
+      "name": "Cuscus",
+      "description": "Flocão + recheio (requeijão, queijo, bacon ou outro ingrediente à escolha)",
+      "price": "13"
+    },
+    {
+      "name": "Waffle congelado",
+      "description": "Waffle integral forno de minas (checar disponibilidade) com pasta de amendoin e geléia ou mel",
+      "price": "9"
+    },
+    {
+      "name": "Bolinho Fit de Chocolate",
+      "description": "Farinha de aveia, ovo, banana, fermento e cacau 100%.",
+      "price": "16"
     }
   ],
   "mains": [
@@ -66,6 +86,26 @@
       "name": "Filé e Spaghetti al gorgonzola",
       "description": "Medalhões de filé e espaguete ao molho gorgonzola.",
       "price": "42"
+    },
+    {
+      "name": "Wrap com batatas",
+      "description": "Carne moída no rap10, queijo, picles e alface.",
+      "price": "22"
+    },
+    {
+      "name": "Churrasco no bafo quente",
+      "description": "Carne boi verde assada na airfryer.",
+      "price": "49"
+    },
+    {
+      "name": "Tilápia & fritas",
+      "description": "Tilápia grelhada na airfryer com batatas e legumes salteados.",
+      "price": "34"
+    },
+    {
+      "name": "Legumes salteados",
+      "description": "Mix de legumes assados, batata, cenoura, pimentão e cebola.",
+      "price": "19"
     },
     {
       "name": "Arroz e Carne na chapa",
@@ -105,39 +145,58 @@
   ],
   "sides": [
     {
-      "name": "Árabe (Terradois, Recanto Chopp, Toshca)",
+      "name": "Árabe",
+      "description": "Terradois, Recanto Chopp, Toshca",
       "price": "??"
     },
     {
-      "name": "Don Diego empanadas",
+      "name": "Empanadas, choripán",
+      "description": "Don Diego",
       "price": "??"
     },
     {
-      "name": "Sirene",
+      "name": "Fish and Chipps",
+      "description": "Sirene",
       "price": "??"
     },
     {
-      "name": "Chicken Beer",
+      "name": "Jantinha e espetinho",
+      "description": "Chicken Beer, Zirán",
       "price": "??"
     },
     {
-      "name": "Maná Poke",
+      "name": "Poke",
+      "description": "Maná Poke",
       "price": "??"
     },
     {
-      "name": "Java's",
+      "name": "Smash Burger",
+      "description": "Java's, TT Burgerl, Weiler",
       "price": "??"
     },
     {
-      "name": "Jerónimo",
+      "name": "Burger Potente",
+      "description": "Dom Rapha, Lifebox",
       "price": "??"
     },
     {
-      "name": "Mac",
+      "name": "FastFood Burgui",
+      "description": "Jerónimo, Mac, BK",
       "price": "??"
     },
     {
-      "name": "Pizza Nob Hill",
+      "name": "PitDog",
+      "description": "Komiketo, Buldog's",
+      "price": "??"
+    },
+    {
+      "name": "Pamonha",
+      "description": "Pamonharia Bueno, Pamonharia Caseira (T-9), Frutos da terra",
+      "price": "??"
+    },
+    {
+      "name": "Pizza",
+      "description": "Nob Hill, A Moda da Casa, Pizza Hut",
       "price": "??"
     }
   ],
