@@ -27,7 +27,7 @@ const CategoryMenu = ({
   return (
     <div className="sticky top-0 left-0 w-full z-40">
       <div
-        style={{ margin: "0 -1.5rem" }}
+        style={{ margin: "0 -1rem" }}
         className={`
           flex overflow-x-auto py-2 gap-x-3 bg-gray-100 rounded-lg shadow-md
           ${TW_SCROLLABLE_CONTAINER_WIDTH} px-${TW_SCROLLABLE_PADDING_WIDTH}
