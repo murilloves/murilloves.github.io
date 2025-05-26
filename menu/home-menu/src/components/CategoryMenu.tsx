@@ -29,6 +29,7 @@ const CategoryMenu = ({
       <div
         style={{ margin: "0 -1rem" }}
         className={`
+          scrollbar-hide
           flex overflow-x-auto py-2 gap-x-3 bg-gray-100 rounded-lg shadow-md
           ${TW_SCROLLABLE_CONTAINER_WIDTH} px-${TW_SCROLLABLE_PADDING_WIDTH}
         `}

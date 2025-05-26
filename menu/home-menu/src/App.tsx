@@ -29,8 +29,8 @@ function App() {
     <Provider>
       <div className="menu">
         <div className="flex justify-between text-xl font-[500]">
-          <span>Home Menu </span>
-          <span> (apto 902)</span>
+          <span className="text-sm">Vereda 902</span>
+          <span className="text-sm">Home Menu</span>
         </div>
         <Logo />
 
