@@ -20,7 +20,7 @@
     },
     {
       "name": "Peanut Butter Jelly",
-      "description": "Pão de fermentação natural com bastante pasta de amendoim e geléia de frutas vermelhas.",
+      "description": "Pão de fermentação natural com muita pasta de amendoim e geléia de frutas vermelhas.",
       "image": "https://www.thenews-messenger.com/gcdn/-mm-/d8d0774057d19139d16e6ede624d76e89947662d/c=1-0-1365-767/local/-/media/2021/03/21/USATODAY/usatsports/imageforentry34-svi.jpg?width=660&height=372&fit=crop&format=pjpg&auto=webp",
       "price": "21"
     },
@@ -54,8 +54,8 @@
       "price": "12"
     },
     {
-      "name": "Cuscus",
-      "description": "Flocão + recheio (requeijão, queijo, bacon ou outro ingrediente à escolha)",
+      "name": "Cuscuz",
+      "description": "Flocão de milho e fatia generosa de queijo. Acompanha requeijão e bacon.",
       "price": "13"
     },
     {
@@ -216,22 +216,27 @@
   "drinks": [
     {
       "name": "Coquinha zero geladinha (hmmm)",
-      "price": "4",
+      "price": "7",
       "category": "drink"
     },
     {
       "name": "Caldo de laranja",
-      "price": "5",
+      "price": "12",
       "category": "drink"
     },
     {
       "name": "Coffee",
-      "price": "6",
+      "price": "9",
       "category": "drink"
     },
     {
-      "name": "Cappuccino Assassino",
-      "price": "8",
+      "name": "Ballerina Cappuccina",
+      "price": "15",
+      "category": "drink"
+    },
+    {
+      "name": "Garapa Cold",
+      "price": "18",
       "category": "drink"
     },
     {

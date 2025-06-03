@@ -47,7 +47,7 @@ const CategoryMenu = ({
               transition-colors duration-200 ease-in-out
               ${
                 activeCategoryId === category.id
-                  ? "dark:bg-indigo-600 dark:text-gray-100 bg-indigo-600 text-gray-100 shadow-md"
+                  ? "dark:bg-indigo-800 dark:text-gray-100 bg-indigo-800 text-gray-100 shadow-md"
                   : "bg-white text-gray-700 dark:bg-gray-100 dark:text-gray-800" // Inactive button: Adjust for dark mode
               }
             `}
