@@ -1,4 +1,4 @@
-const basePath = process.env.NODE_ENV === "production" ? "" : "";
+const basePath = process.env.NODE_ENV === "production" ? "/dev" : "";
 
 /** @type {import('next').NextConfig} */
 const withMDX = require("@next/mdx")({
