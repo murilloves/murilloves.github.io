@@ -12,7 +12,14 @@ export interface Project {
   featured: boolean;
 }
 
-export type ProjectCategory = "web" | "mobile" | "fullstack" | "open-source";
+export type ProjectCategory =
+  | "web"
+  | "mobile"
+  | "fullstack"
+  | "open-source"
+  | "game"
+  | "utility"
+  | "landing";
 
 export interface Experience {
   id: string;

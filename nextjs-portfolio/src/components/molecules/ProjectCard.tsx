@@ -29,7 +29,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
             height={100}
             src={project.imageUrl}
             alt={project.title}
-            className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+            className="w-full h-full object-cover group-hover:scale-103 transition-transform duration-300"
           />
         ) : (
           <div className="w-full h-full flex items-center justify-center">
@@ -77,15 +77,23 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
         {/* Actions */}
         <div className="flex gap-2">
           {project.demoUrl && (
-            <Button variant="primary" size="sm" className="flex-1">
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              className="border flex items-center justify-center rounded-md flex-[4] font-bold"
+            >
               <ExternalLink className="w-4 h-4 mr-1" />
-              Demo
-            </Button>
+              More
+            </a>
           )}
           {project.githubUrl && (
-            <Button variant="ghost" size="sm">
+            <a
+              href={project.githubUrl}
+              target="_blank"
+              className="border flex items-center justify-center rounded-md flex-1 font-bold"
+            >
               <Github className="w-4 h-4" />
-            </Button>
+            </a>
           )}
         </div>
       </div>

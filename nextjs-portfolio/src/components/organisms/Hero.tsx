@@ -32,7 +32,7 @@ export default function Hero() {
 
   return (
     <section
-      id="home"
+      id="home-hero"
       className="min-h-screen flex items-center justify-center relative overflow-hidden"
     >
       {/* Background Elements */}
@@ -54,7 +54,7 @@ export default function Hero() {
             variant="caption"
             className="mb-4 uppercase tracking-wider font-semibold text-accent-blue"
           >
-            Senior Frontend Software Engineer
+            Senior Software Engineer
           </Typography>
         </motion.div>
 

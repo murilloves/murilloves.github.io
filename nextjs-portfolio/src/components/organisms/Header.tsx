@@ -32,20 +32,18 @@ export default function Header() {
     <motion.header
       initial={{ y: -100 }}
       animate={{ y: 0 }}
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "bg-white/80 dark:bg-gray-900/80 backdrop-blur-md border-b border-gray-200/50 dark:border-gray-800/50"
-          : "bg-transparent"
+      className={`fixed top-0 left-0 right-0 z-[1050] transition-all duration-300 ${
+        scrolled ? "bg-black/5 backdrop-blur-md" : "bg-transparent opacity-0"
       }`}
     >
       <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
           <motion.div
-            whileHover={{ scale: 1.05 }}
-            className="font-bold text-xl text-gray-900 dark:text-gray-100"
+            whileHover={{ scale: 1.01 }}
+            className="cursor-pointer font-bold text-xl text-gray-300 dark:text-gray-100"
           >
-            <span className="text-accent-blue">M</span>urillo
+            <span className="text-accent-blue">M</span>urilloves
           </motion.div>
 
           {/* Desktop Navigation */}
@@ -54,7 +52,7 @@ export default function Header() {
               <a
                 key={item.name}
                 href={item.href}
-                className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200 font-medium"
+                className="text-gray-400 hover:text-white dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200 font-medium"
               >
                 {item.name}
               </a>

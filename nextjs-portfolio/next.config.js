@@ -8,6 +8,20 @@ const withMDX = require("@next/mdx")({
 });
 
 const nextConfig = {
+  async headers() {
+    return [
+      {
+        source: "/landing.html",
+        headers: [
+          {
+            key: "X-Frame-Options",
+            value: "SAMEORIGIN",
+          },
+        ],
+      },
+    ];
+  },
+
   // Add this line for static export
   output: "export",
 
