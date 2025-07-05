@@ -1,3 +1,5 @@
+const basePath = process.env.NODE_ENV === "production" ? "/dev" : "";
+
 /** @type {import('next').NextConfig} */
 const withMDX = require("@next/mdx")({
   extension: /\.mdx?$/,
@@ -8,6 +10,26 @@ const withMDX = require("@next/mdx")({
 });
 
 const nextConfig = {
+  // Configure for GitHub Pages subdirectory
+  basePath: basePath,
+  assetPrefix: basePath,
+
+  // Add this line for static export
+  output: "export",
+
+  // Remove trailing slash to prevent issues with GitHub Pages
+  trailingSlash: true,
+
+  experimental: {
+    mdxRs: true,
+  },
+
+  images: {
+    unoptimized: true, // Required for static export
+    domains: ["your-domain.com"],
+    formats: ["image/avif", "image/webp"],
+  },
+
   async headers() {
     return [
       {
@@ -19,25 +41,6 @@ const nextConfig = {
           },
         ],
       },
-    ];
-  },
-
-  // Add this line for static export
-  output: "export",
-
-  experimental: {
-    mdxRs: true,
-  },
-  images: {
-    // Note: next/image optimization will NOT work with static export.
-    // You might need to use standard <img> tags or a different image optimization service.
-    // If you keep next/image, it will fallback to a basic <img> tag without optimization.
-    unoptimized: true, // Consider adding this if you want to use next/image without optimization errors
-    domains: ["your-domain.com"],
-    formats: ["image/avif", "image/webp"],
-  },
-  async headers() {
-    return [
       {
         source: "/(.*)",
         headers: [
