@@ -5,7 +5,6 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github, Play } from "lucide-react";
 import { Project } from "@/types";
 import Badge from "@/components/atoms/Badge";
-import Button from "@/components/atoms/Button";
 import Image from "next/image";
 
 interface ProjectCardProps {

@@ -138,8 +138,10 @@ const MurilloGalaxyPresentation: React.FC = () => {
         yDivisorFactor: Math.floor(scrHeight / movingVelocity),
       };
 
-      const starElements = document.querySelectorAll(".star-element");
-      starElements.forEach((starElement: any, index) => {
+      const starElements = document.querySelectorAll(
+        ".star-element"
+      ) as NodeListOf<HTMLElement>;
+      starElements.forEach((starElement: HTMLElement, index) => {
         const randomMovement = Math.random();
         let forwardOrBackwards = 0;
 
@@ -309,7 +311,7 @@ const MurilloGalaxyPresentation: React.FC = () => {
                   className="presentation-text"
                   data-delay="1000"
                 >
-                  &nbsp;I'm
+                  &nbsp;I&apos;m
                 </span>
               </span>
               <span className="fadeOpacity3 text-my-name font-semibold">
