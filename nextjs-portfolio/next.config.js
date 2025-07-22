@@ -15,7 +15,7 @@ const nextConfig = {
   assetPrefix: basePath,
 
   // Ensure static export works properly
-  distDir: "out",
+  // distDir: "../dev",
 
   // Add this line for static export
   output: "export",

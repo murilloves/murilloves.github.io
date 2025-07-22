@@ -334,7 +334,7 @@ const MurilloGalaxyPresentation: React.FC = () => {
                   className="presentation-text"
                   data-delay="1000"
                 >
-                  A FullStack software engineer.
+                  A Senior software engineer.
                 </span>
               </span>
             </div>

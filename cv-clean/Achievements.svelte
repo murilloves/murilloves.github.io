@@ -1,12 +1,13 @@
 <div class="section-summary">
     <h3 class="subtitle">
-        CAREER ACHIEVEMENTS
+        ACHIEVEMENTS
     </h3>
-    <ul class="topic square">
-        <li>Include 4/5 key achievements or highlights. Should be relevant and quantifiable.</li>
-        <li>Hired and led a team of 30 sales staff.</li>
-        <li>Grew sales revenue by 120%, from x to y.</li>
-        <li>Xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx</li>
+    <ul class="topic decimal">
+        <!-- Include 4/5 key achievements or highlights. Should be relevant and quantifiable. -->
+        <li>Identified performance issues an cut down the screen render time by four times, also reducing overfetch</li><!-- Actuar Screen -->
+        <li>Led a team of 4 other Frontend developers and increased the amount of tasks delivered by the team by up to 34% per Sprint</li><!-- Using WBS (Work Breakdown Structure) and Scrum Poker-->
+        <li>Given talks to a large community. Also guided entry-level devs.</li>
+        <!-- <li>Taught game programming to needy children</li> -->
     </ul>
 </div>
 
@@ -14,9 +15,10 @@
 	.subtitle {
 		text-transform: uppercase;
 		text-decoration: underline;
+		font-weight: 600;
 	}
-	ul.square > li {
-		list-style-type: square;
+	ul.decimal > li {
+		list-style-type: decimal;
 	}
 
 	li {word-wrap: break-word;}

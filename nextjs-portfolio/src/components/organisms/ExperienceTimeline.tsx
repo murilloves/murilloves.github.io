@@ -9,7 +9,10 @@ import Badge from "@/components/atoms/Badge";
 
 export default function ExperienceTimeline() {
   return (
-    <section id="experience" className="py-20 bg-gray-50 dark:bg-gray-900/50">
+    <section
+      id="experience"
+      className="py-20 bg-gray-900"
+    >
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -22,7 +25,7 @@ export default function ExperienceTimeline() {
           </Typography>
           <Typography
             variant="body"
-            className="text-gray-600 dark:text-gray-400"
+            className="text-gray-400"
           >
             My journey as a frontend engineer, building impactful solutions
             across different domains.
@@ -44,7 +47,7 @@ export default function ExperienceTimeline() {
             >
               {/* Timeline Dot */}
               <div
-                className={`flex-shrink-0 w-4 h-4 rounded-full border-4 border-white dark:border-gray-900 z-10 ${
+                className={`flex-shrink-0 w-4 h-4 rounded-full border-4 border-gray-900 z-10 ${
                   experience.current
                     ? "bg-accent-blue shadow-lg shadow-accent-blue/30"
                     : "bg-gray-400"
@@ -52,7 +55,7 @@ export default function ExperienceTimeline() {
               />
 
               {/* Content */}
-              <div className="ml-8 bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg flex-1">
+              <div className="ml-8 bg-gray-800 rounded-2xl p-6 shadow-lg flex-1">
                 <div className="flex items-start justify-between mb-4">
                   <div>
                     <Typography variant="h4" className="mb-1">
@@ -66,7 +69,7 @@ export default function ExperienceTimeline() {
                     </Typography>
                   </div>
 
-                  <div className="flex items-center text-sm text-gray-500 dark:text-gray-400">
+                  <div className="flex items-center text-sm text-gray-400">
                     <Calendar className="w-4 h-4 mr-1" />
                     {experience.period}
                   </div>
@@ -76,7 +79,7 @@ export default function ExperienceTimeline() {
                   {experience.description.map((item, idx) => (
                     <li
                       key={idx}
-                      className="text-gray-600 dark:text-gray-400 flex items-start"
+                      className="text-gray-300 flex items-start"
                     >
                       <span className="w-1.5 h-1.5 bg-accent-blue rounded-full mt-2 mr-3 flex-shrink-0" />
                       {item}

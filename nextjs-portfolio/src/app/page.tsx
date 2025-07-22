@@ -9,12 +9,12 @@ import Footer from "@/components/organisms/Footer";
 
 export default function HomePage() {
   return (
-    <main className="min-h-screen bg-white dark:bg-gray-900 text-gray-900 dark:text-gray-100">
+    <main className="min-h-screen bg-gray-900 text-gray-100">
       <Header />
       <GalaxyFront_HTML />
       <Hero />
-      <ProjectsSection />
       <SkillsSection />
+      <ProjectsSection />
       <ExperienceTimeline />
       <Footer />
     </main>

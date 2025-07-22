@@ -48,4 +48,4 @@ export interface Skill {
   icon?: string;
 }
 
-export type SkillCategory = "frontend" | "backend" | "tools" | "design";
+export type SkillCategory = "frontend" | "backend" | "uiux" | "devops" | "testing" | "database" | "dataviz" | "cms" | "methodology";

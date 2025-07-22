@@ -14,9 +14,8 @@ export default function Badge({
 }: BadgeProps) {
   const variants = {
     default: "bg-accent-blue text-white",
-    secondary: "bg-gray-100 text-gray-900 dark:bg-gray-800 dark:text-gray-100",
-    outline:
-      "border border-gray-200 text-gray-900 dark:border-gray-700 dark:text-gray-100",
+    secondary: "bg-gray-700 text-gray-100",
+    outline: "border border-gray-600 text-gray-100",
   };
 
   return (

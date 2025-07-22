@@ -36,7 +36,7 @@ export default function ProjectsSection() {
           viewport={{ once: true }}
           className="text-center mb-12"
         >
-          <Typography variant="h2" className="mb-4">
+          <Typography variant="h2" className="mb-4 text-gray-800">
             Featured Projects
           </Typography>
           <Typography

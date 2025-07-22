@@ -19,15 +19,44 @@ export default function SkillsSection() {
       color: "from-accent-green to-green-600",
     },
     {
-      key: "tools",
-      label: "Tools & DevOps",
+      key: "uiux",
+      label: "UI/UX & Design",
+      color: "from-pink-500 to-rose-600",
+    },
+    {
+      key: "devops",
+      label: "DevOps & Tools",
       color: "from-accent-purple to-purple-600",
     },
-    { key: "design", label: "Design", color: "from-pink-500 to-rose-600" },
+    {
+      key: "testing",
+      label: "Testing",
+      color: "from-orange-500 to-red-600",
+    },
+    {
+      key: "database",
+      label: "Database",
+      color: "from-emerald-500 to-teal-600",
+    },
+    {
+      key: "dataviz",
+      label: "Data Visualization",
+      color: "from-cyan-500 to-blue-600",
+    },
+    {
+      key: "cms",
+      label: "CMS",
+      color: "from-indigo-500 to-purple-600",
+    },
+    {
+      key: "methodology",
+      label: "Methodology",
+      color: "from-yellow-500 to-orange-600",
+    },
   ];
 
   return (
-    <section className="py-20">
+    <section className="py-20 bg-gray-900">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
@@ -40,14 +69,14 @@ export default function SkillsSection() {
           </Typography>
           <Typography
             variant="body"
-            className="max-w-2xl mx-auto text-gray-600 dark:text-gray-400"
+            className="max-w-2xl mx-auto text-gray-400"
           >
             A comprehensive toolkit built through years of experience in modern
             web development.
           </Typography>
         </motion.div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {skillCategories.map((category) => {
             const categorySkills = skills.filter(
               (skill) => skill.category === category.key
@@ -59,7 +88,7 @@ export default function SkillsSection() {
                 initial={{ opacity: 0, y: 20 }}
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
-                className="bg-white dark:bg-gray-800 rounded-2xl p-6 shadow-lg"
+                className="bg-gray-800 rounded-2xl p-6 shadow-lg"
               >
                 <div
                   className={`inline-flex px-3 py-1 rounded-full text-sm font-medium text-white bg-gradient-to-r ${category.color} mb-4`}

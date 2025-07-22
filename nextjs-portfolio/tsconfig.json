@@ -34,7 +34,8 @@
     ".next/types/**/*.ts",
     "next-env.d.ts",
     "next.config.js",
-    "out/types/**/*.ts"
+    "out/types/**/*.ts",
+    "../dev/types/**/*.ts"
   ],
   "exclude": [
     "node_modules"
